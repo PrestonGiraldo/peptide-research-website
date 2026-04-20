@@ -27,7 +27,7 @@ export function Layout491_1() {
     <section className="px-[5%] py-16 md:py-24 lg:py-28" style={{ background: "#f5f2ec" }}>
       <div className="container">
         <div className="mx-auto mb-12 max-w-lg text-center md:mb-18 lg:mb-20">
-          <p style={{ fontFamily: "Poppins, Arial, sans-serif", fontWeight: 600, fontSize: "0.72rem", letterSpacing: "0.12em", textTransform: "uppercase", color: "#d97757", marginBottom: "0.75rem" }}>Documentation</p>
+          <p style={{ fontFamily: "Poppins, Arial, sans-serif", fontWeight: 600, fontSize: "0.72rem", letterSpacing: "0.12em", textTransform: "uppercase", color: "#C8A84B", marginBottom: "0.75rem" }}>Documentation</p>
           <h2 style={{ fontFamily: "Poppins, Arial, sans-serif", fontWeight: 800, fontSize: "clamp(1.75rem, 3.5vw, 2.75rem)", letterSpacing: "-0.03em", color: "#141413", lineHeight: 1.1, marginBottom: "1rem" }}>
             Full compliance, documented end-to-end
           </h2>

@@ -22,7 +22,7 @@ const useCarousel = () => {
   }, [api]);
   const handleDotClick = (i) => () => api?.scrollTo(i);
   const dotClassName = (i) => clsx("mx-[3px] h-2 rounded-full transition-all duration-300", {
-    "bg-[#d97757] w-4": current === i + 1,
+    "bg-[#C8A84B] w-4": current === i + 1,
     "bg-neutral-light w-2": current !== i + 1,
   });
   return { setApi, handleDotClick, dotClassName };
@@ -40,7 +40,7 @@ function ProductCard({ product }) {
             style={{ transform: hovered ? "scale(1.04)" : "scale(1)" }} />
           <div className="absolute inset-0" style={{ background: "rgba(20,20,19,0.1)", opacity: hovered ? 0 : 1, transition: "opacity 0.3s ease" }} />
           {product.tag && (
-            <div className="absolute top-3 left-3" style={{ fontFamily: "Poppins, Arial, sans-serif", fontSize: "0.62rem", fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase", background: "#d97757", color: "#faf9f5", padding: "3px 10px", borderRadius: 2 }}>
+            <div className="absolute top-3 left-3" style={{ fontFamily: "Poppins, Arial, sans-serif", fontSize: "0.62rem", fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase", background: "#C8A84B", color: "#faf9f5", padding: "3px 10px", borderRadius: 2 }}>
               {product.tag}
             </div>
           )}
@@ -51,7 +51,7 @@ function ProductCard({ product }) {
         </div>
         <div className="flex items-center justify-between">
           <div style={{ fontFamily: "Poppins, Arial, sans-serif", fontWeight: 700, fontSize: "1.1rem", color: "#141413" }}>{product.price}</div>
-          <div style={{ fontFamily: "Poppins, Arial, sans-serif", fontSize: "0.72rem", fontWeight: 600, color: "#d97757", letterSpacing: "0.06em", textTransform: "uppercase", opacity: hovered ? 1 : 0, transition: "opacity 0.2s ease" }}>
+          <div style={{ fontFamily: "Poppins, Arial, sans-serif", fontSize: "0.72rem", fontWeight: 600, color: "#C8A84B", letterSpacing: "0.06em", textTransform: "uppercase", opacity: hovered ? 1 : 0, transition: "opacity 0.2s ease" }}>
             View →
           </div>
         </div>
@@ -67,8 +67,8 @@ export function Product11() {
       <div className="container">
         <div className="mb-12 grid grid-cols-1 items-end gap-8 md:mb-18 md:grid-cols-[1fr_max-content] lg:mb-20">
           <div className="max-w-lg">
-            <div style={{ width: 40, height: 3, background: "#d97757", borderRadius: 2, marginBottom: "1.25rem" }} />
-            <p style={{ fontFamily: "Poppins, Arial, sans-serif", fontWeight: 600, fontSize: "0.72rem", letterSpacing: "0.12em", textTransform: "uppercase", color: "#d97757", marginBottom: "0.75rem" }}>Catalog</p>
+            <div style={{ width: 40, height: 3, background: "#C8A84B", borderRadius: 2, marginBottom: "1.25rem" }} />
+            <p style={{ fontFamily: "Poppins, Arial, sans-serif", fontWeight: 600, fontSize: "0.72rem", letterSpacing: "0.12em", textTransform: "uppercase", color: "#C8A84B", marginBottom: "0.75rem" }}>Catalog</p>
             <h2 style={{ fontFamily: "Poppins, Arial, sans-serif", fontWeight: 800, fontSize: "clamp(2rem, 4vw, 3rem)", letterSpacing: "-0.03em", color: "#141413", lineHeight: 1.1, marginBottom: "0.75rem" }}>Research Peptides</h2>
             <p style={{ fontFamily: "Lora, Georgia, serif", color: "#4a4a48", fontSize: "1rem", lineHeight: 1.72 }}>Verified purity with certificates of analysis. Every compound, every batch.</p>
           </div>

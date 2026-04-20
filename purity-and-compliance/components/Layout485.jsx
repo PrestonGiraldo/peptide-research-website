@@ -33,7 +33,7 @@ function FeatureCard({ feature, children }) {
   return (
     <div className="flex flex-col items-start justify-center py-8 md:py-0">
       <div ref={ref} className="mb-8 mt-8 h-0.5 w-full md:mt-0" style={{ background: "rgba(20,20,19,0.12)" }}>
-        <motion.div className="h-0.5" style={{ ...widthStyle, background: "#d97757" }} />
+        <motion.div className="h-0.5" style={{ ...widthStyle, background: "#C8A84B" }} />
       </div>
       {children}
     </div>
@@ -66,7 +66,7 @@ export function Layout485() {
           <div className="grid auto-cols-fr grid-cols-1 gap-x-12 gap-y-16 md:gap-y-28">
             {features.map((f) => (
               <FeatureCard key={f.number} feature={f}>
-                <p style={{ fontFamily: "Poppins, Arial, sans-serif", fontWeight: 600, fontSize: "0.72rem", letterSpacing: "0.12em", textTransform: "uppercase", color: "#d97757", marginBottom: "0.75rem" }}>{f.label}</p>
+                <p style={{ fontFamily: "Poppins, Arial, sans-serif", fontWeight: 600, fontSize: "0.72rem", letterSpacing: "0.12em", textTransform: "uppercase", color: "#C8A84B", marginBottom: "0.75rem" }}>{f.label}</p>
                 <h2 style={{ fontFamily: "Poppins, Arial, sans-serif", fontWeight: 800, fontSize: "clamp(1.6rem, 3vw, 2.25rem)", letterSpacing: "-0.03em", color: "#141413", lineHeight: 1.15, marginBottom: "1rem" }}>
                   {f.heading}
                 </h2>

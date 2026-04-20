@@ -13,8 +13,8 @@
   --color-text-secondary: #4a4a48;
   --color-text-alternative: #faf9f5;
   --color-border-primary: rgba(20, 20, 19, 0.12);
-  --color-brand-orange: #d97757;
-  --color-brand-blue: #6a9bcc;
+  --color-brand-gold: #C8A84B;
+  --color-brand-blue: #B8963A;
   --color-brand-green: #788c5d;
 }
 
@@ -92,7 +92,7 @@ nav a::after {
   left: 0;
   width: 0;
   height: 1.5px;
-  background-color: var(--color-brand-orange);
+  background-color: var(--color-brand-gold);
   transition: width 0.25s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
@@ -106,8 +106,8 @@ nav a:hover::after {
   [class*="bg-background-alternative"],
   button[class*="variant-primary"],
   a[class*="variant-primary"] {
-    background-color: var(--color-brand-orange) !important;
-    border-color: var(--color-brand-orange) !important;
+    background-color: var(--color-brand-gold) !important;
+    border-color: var(--color-brand-gold) !important;
     color: #faf9f5 !important;
     font-family: "Poppins", Arial, sans-serif;
     font-weight: 600;
@@ -116,10 +116,10 @@ nav a:hover::after {
   }
 
   [class*="bg-background-alternative"]:hover {
-    background-color: #c4663f !important;
-    border-color: #c4663f !important;
+    background-color: #A8863A !important;
+    border-color: #A8863A !important;
     transform: translateY(-1px);
-    box-shadow: 0 4px 16px rgba(217, 119, 87, 0.35);
+    box-shadow: 0 4px 16px rgba(200, 168, 75, 0.35);
   }
 }
 
@@ -134,7 +134,7 @@ nav a:hover::after {
   content: "";
   position: absolute;
   inset: 0;
-  background: radial-gradient(ellipse at 30% 50%, rgba(217, 119, 87, 0.08) 0%, transparent 60%),
+  background: radial-gradient(ellipse at 30% 50%, rgba(200, 168, 75, 0.08) 0%, transparent 60%),
               radial-gradient(ellipse at 70% 30%, rgba(106, 155, 204, 0.06) 0%, transparent 50%);
   pointer-events: none;
 }
@@ -212,8 +212,8 @@ textarea {
 input[type="email"]:focus,
 input[type="text"]:focus,
 textarea:focus {
-  border-color: var(--color-brand-orange);
-  box-shadow: 0 0 0 3px rgba(217, 119, 87, 0.12);
+  border-color: var(--color-brand-gold);
+  box-shadow: 0 0 0 3px rgba(200, 168, 75, 0.12);
   outline: none;
 }
 
@@ -239,14 +239,14 @@ textarea:focus {
 .accent-line {
   width: 48px;
   height: 3px;
-  background: var(--color-brand-orange);
+  background: var(--color-brand-gold);
   border-radius: 2px;
   margin-bottom: 1.5rem;
 }
 
 /* ─── Orange highlight text ───────────────────────────────── */
 .text-accent {
-  color: var(--color-brand-orange);
+  color: var(--color-brand-gold);
 }
 
 /* ─── Dark section override ───────────────────────────────── */
@@ -257,6 +257,6 @@ textarea:focus {
 
 /* ─── Selection color ─────────────────────────────────────── */
 ::selection {
-  background-color: rgba(217, 119, 87, 0.25);
+  background-color: rgba(200, 168, 75, 0.25);
   color: #141413;
 }

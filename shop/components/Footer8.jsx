@@ -24,7 +24,7 @@ export function Footer8() {
             <p style={{ fontFamily: "Poppins, Arial, sans-serif", fontWeight: 600, fontSize: "0.75rem", letterSpacing: "0.12em", textTransform: "uppercase", color: "rgba(250,249,245,0.4)", marginBottom: "1.25rem" }}>Company</p>
             {[["About Us", "/about-us"], ["Purity & Compliance", "/purity-and-compliance"], ["Contact", "/contact"]].map(([label, to]) => (
               <Link key={to} to={to} className="block mb-3" style={{ fontFamily: "Poppins, Arial, sans-serif", fontSize: "0.9rem", color: "rgba(250,249,245,0.65)", transition: "color 0.2s ease" }}
-                onMouseEnter={e => { e.currentTarget.style.color = "#d97757"; }}
+                onMouseEnter={e => { e.currentTarget.style.color = "#C8A84B"; }}
                 onMouseLeave={e => { e.currentTarget.style.color = "rgba(250,249,245,0.65)"; }}>
                 {label}
               </Link>
@@ -36,7 +36,7 @@ export function Footer8() {
             <p style={{ fontFamily: "Poppins, Arial, sans-serif", fontWeight: 600, fontSize: "0.75rem", letterSpacing: "0.12em", textTransform: "uppercase", color: "rgba(250,249,245,0.4)", marginBottom: "1.25rem" }}>Shop</p>
             {[["All Peptides", "/shop"], ["Product Info", "/product"], ["View COAs", "/purity-and-compliance"]].map(([label, to]) => (
               <Link key={to} to={to} className="block mb-3" style={{ fontFamily: "Poppins, Arial, sans-serif", fontSize: "0.9rem", color: "rgba(250,249,245,0.65)", transition: "color 0.2s ease" }}
-                onMouseEnter={e => { e.currentTarget.style.color = "#d97757"; }}
+                onMouseEnter={e => { e.currentTarget.style.color = "#C8A84B"; }}
                 onMouseLeave={e => { e.currentTarget.style.color = "rgba(250,249,245,0.65)"; }}>
                 {label}
               </Link>
@@ -50,12 +50,12 @@ export function Footer8() {
             <form onSubmit={handleSubmit} className="flex gap-2">
               <input type="email" placeholder="your@email.com" value={email} onChange={e => setEmail(e.target.value)} required
                 style={{ flex: 1, background: "rgba(250,249,245,0.07)", border: "1.5px solid rgba(250,249,245,0.15)", borderRadius: 4, padding: "10px 14px", color: "#faf9f5", fontFamily: "Poppins, Arial, sans-serif", fontSize: "0.85rem", outline: "none", transition: "border-color 0.2s ease" }}
-                onFocus={e => { e.target.style.borderColor = "#d97757"; }}
+                onFocus={e => { e.target.style.borderColor = "#C8A84B"; }}
                 onBlur={e => { e.target.style.borderColor = "rgba(250,249,245,0.15)"; }} />
               <button type="submit"
-                style={{ background: "#d97757", color: "#faf9f5", border: "none", borderRadius: 4, padding: "10px 18px", fontFamily: "Poppins, Arial, sans-serif", fontWeight: 600, fontSize: "0.8rem", cursor: "pointer", whiteSpace: "nowrap", transition: "background 0.2s ease" }}
-                onMouseEnter={e => { e.currentTarget.style.background = "#c4663f"; }}
-                onMouseLeave={e => { e.currentTarget.style.background = "#d97757"; }}>
+                style={{ background: "#C8A84B", color: "#faf9f5", border: "none", borderRadius: 4, padding: "10px 18px", fontFamily: "Poppins, Arial, sans-serif", fontWeight: 600, fontSize: "0.8rem", cursor: "pointer", whiteSpace: "nowrap", transition: "background 0.2s ease" }}
+                onMouseEnter={e => { e.currentTarget.style.background = "#A8863A"; }}
+                onMouseLeave={e => { e.currentTarget.style.background = "#C8A84B"; }}>
                 Join
               </button>
             </form>
@@ -77,7 +77,7 @@ export function Footer8() {
             ))}
           </div>
           <p style={{ fontFamily: "Poppins, Arial, sans-serif", fontSize: "0.8rem", color: "rgba(250,249,245,0.3)" }}>
-            © 2026 Your Company. All products for research use only.
+            © 2026 Prime Labs. All products for research use only.
           </p>
         </div>
       </div>

@@ -1,9 +1,9 @@
 import React from "react";
 
 const reviewers = [
-  { name: "Dr. Sarah Chen", role: "Research Biochemist", initials: "SC", color: "#d97757",
+  { name: "Dr. Sarah Chen", role: "Research Biochemist", initials: "SC", color: "#C8A84B",
     quote: "The COA documentation is the most thorough I have seen from any domestic supplier. HPLC results match their published specs every single batch." },
-  { name: "Marcus Webb", role: "Independent Researcher", initials: "MW", color: "#6a9bcc",
+  { name: "Marcus Webb", role: "Independent Researcher", initials: "MW", color: "#B8963A",
     quote: "Fast shipping, consistent purity, and a team that actually answers technical questions. I have been ordering for two years with zero issues." },
   { name: "Dr. Priya Nair", role: "Biotech Lab Director", initials: "PN", color: "#788c5d",
     quote: "Switched from an overseas supplier after a failed batch. Every order since has passed our in-house QC on the first test. Night and day difference." },
@@ -14,8 +14,8 @@ export function Testimonial22() {
     <section className="px-[5%] py-16 md:py-24 lg:py-28" style={{ background: "#faf9f5" }}>
       <div className="container">
         <div className="mb-12 md:mb-18 lg:mb-20 text-center">
-          <div style={{ width: 40, height: 3, background: "#d97757", borderRadius: 2, margin: "0 auto 1.25rem" }} />
-          <p style={{ fontFamily: "Poppins, Arial, sans-serif", fontWeight: 600, fontSize: "0.72rem", letterSpacing: "0.12em", textTransform: "uppercase", color: "#d97757", marginBottom: "0.75rem" }}>Testimonials</p>
+          <div style={{ width: 40, height: 3, background: "#C8A84B", borderRadius: 2, margin: "0 auto 1.25rem" }} />
+          <p style={{ fontFamily: "Poppins, Arial, sans-serif", fontWeight: 600, fontSize: "0.72rem", letterSpacing: "0.12em", textTransform: "uppercase", color: "#C8A84B", marginBottom: "0.75rem" }}>Testimonials</p>
           <h2 style={{ fontFamily: "Poppins, Arial, sans-serif", fontWeight: 800, fontSize: "clamp(1.75rem, 3.5vw, 2.75rem)", letterSpacing: "-0.03em", color: "#141413", lineHeight: 1.1 }}>
             Trusted by researchers
           </h2>
