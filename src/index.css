@@ -1,0 +1,262 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─── Brand token overrides ──────────────────────────────── */
+:root {
+  --color-background-primary: #faf9f5;
+  --color-background-secondary: #f0ede6;
+  --color-background-alternative: #141413;
+  --color-text-primary: #141413;
+  --color-text-secondary: #4a4a48;
+  --color-text-alternative: #faf9f5;
+  --color-border-primary: rgba(20, 20, 19, 0.12);
+  --color-brand-orange: #d97757;
+  --color-brand-blue: #6a9bcc;
+  --color-brand-green: #788c5d;
+}
+
+/* ─── Base typography ─────────────────────────────────────── */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    font-family: "Poppins", Arial, sans-serif;
+    background-color: #faf9f5;
+    color: #141413;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: "Poppins", Arial, sans-serif;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+  }
+
+  p, li, blockquote {
+    font-family: "Lora", Georgia, serif;
+    line-height: 1.7;
+  }
+
+  a {
+    transition: color 0.2s ease, opacity 0.2s ease;
+  }
+}
+
+/* ─── Scroll-triggered fade-up animation ─────────────────── */
+@layer utilities {
+  .reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+                transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .reveal-delay-100 { transition-delay: 0.1s; }
+  .reveal-delay-200 { transition-delay: 0.2s; }
+  .reveal-delay-300 { transition-delay: 0.3s; }
+  .reveal-delay-400 { transition-delay: 0.4s; }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* ─── Navbar ──────────────────────────────────────────────── */
+#relume nav,
+section#relume:has(nav) {
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+/* Navbar link hover underline effect */
+nav a,
+.navbar-link {
+  position: relative;
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 1.5px;
+  background-color: var(--color-brand-orange);
+  transition: width 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+/* ─── Buttons ─────────────────────────────────────────────── */
+@layer components {
+  /* Override Relume primary button with orange brand color */
+  [class*="bg-background-alternative"],
+  button[class*="variant-primary"],
+  a[class*="variant-primary"] {
+    background-color: var(--color-brand-orange) !important;
+    border-color: var(--color-brand-orange) !important;
+    color: #faf9f5 !important;
+    font-family: "Poppins", Arial, sans-serif;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    transition: background-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+  }
+
+  [class*="bg-background-alternative"]:hover {
+    background-color: #c4663f !important;
+    border-color: #c4663f !important;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 16px rgba(217, 119, 87, 0.35);
+  }
+}
+
+/* ─── Hero sections ───────────────────────────────────────── */
+.hero-bg {
+  background: linear-gradient(135deg, #141413 0%, #1a2318 45%, #0d1929 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 30% 50%, rgba(217, 119, 87, 0.08) 0%, transparent 60%),
+              radial-gradient(ellipse at 70% 30%, rgba(106, 155, 204, 0.06) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+/* Animated grain texture on hero */
+.hero-bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+/* ─── Section transitions & spacing ──────────────────────── */
+section {
+  transition: background-color 0.3s ease;
+}
+
+/* ─── Cards & product tiles ───────────────────────────────── */
+.product-card,
+[class*="CarouselItem"] a {
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.product-card:hover,
+[class*="CarouselItem"] a:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(20, 20, 19, 0.12);
+}
+
+/* Product image containers — elegant dark placeholder */
+[class*="aspect-"] img[src*="placeholder"],
+img[src*="placeholder-image"] {
+  background: linear-gradient(135deg, #1e1e1c 0%, #2a2a28 50%, #1a1f2e 100%);
+  object-fit: cover;
+}
+
+/* ─── Stat numbers ────────────────────────────────────────── */
+[class*="text-10xl"],
+[class*="text-9xl"],
+[class*="text-8xl"] {
+  font-family: "Poppins", Arial, sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+
+/* ─── Testimonials ───────────────────────────────────────── */
+blockquote, [class*="Testimonial"] p {
+  font-family: "Lora", Georgia, serif;
+  font-style: italic;
+}
+
+/* ─── Footer ─────────────────────────────────────────────── */
+footer {
+  border-top: 1px solid rgba(20, 20, 19, 0.1);
+  background-color: #faf9f5;
+}
+
+footer .h-px {
+  background: linear-gradient(to right, transparent, rgba(20,20,19,0.15), transparent);
+  height: 1px;
+}
+
+/* ─── Forms & inputs ──────────────────────────────────────── */
+input[type="email"],
+input[type="text"],
+textarea {
+  font-family: "Poppins", Arial, sans-serif;
+  border: 1.5px solid rgba(20, 20, 19, 0.2);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input[type="email"]:focus,
+input[type="text"]:focus,
+textarea:focus {
+  border-color: var(--color-brand-orange);
+  box-shadow: 0 0 0 3px rgba(217, 119, 87, 0.12);
+  outline: none;
+}
+
+/* ─── Scroll reveal observer init via CSS ─────────────────── */
+@media (prefers-reduced-motion: no-preference) {
+  .section-animate > * {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+
+  .section-animate.in-view > * {
+    opacity: 1;
+    transform: none;
+  }
+
+  .section-animate > *:nth-child(2) { transition-delay: 0.1s; }
+  .section-animate > *:nth-child(3) { transition-delay: 0.2s; }
+  .section-animate > *:nth-child(4) { transition-delay: 0.3s; }
+}
+
+/* ─── Accent divider line ─────────────────────────────────── */
+.accent-line {
+  width: 48px;
+  height: 3px;
+  background: var(--color-brand-orange);
+  border-radius: 2px;
+  margin-bottom: 1.5rem;
+}
+
+/* ─── Orange highlight text ───────────────────────────────── */
+.text-accent {
+  color: var(--color-brand-orange);
+}
+
+/* ─── Dark section override ───────────────────────────────── */
+.dark-section {
+  background-color: #141413;
+  color: #faf9f5;
+}
+
+/* ─── Selection color ─────────────────────────────────────── */
+::selection {
+  background-color: rgba(217, 119, 87, 0.25);
+  color: #141413;
+}
