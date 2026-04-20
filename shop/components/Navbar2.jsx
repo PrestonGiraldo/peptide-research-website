@@ -34,8 +34,8 @@ export function Navbar2() {
         <div className="flex min-h-16 items-center justify-between px-[5%] md:min-h-18 lg:min-h-full lg:px-0">
           <Link to="/">
             <img
-              src="https://d22po4pjz3o32e.cloudfront.net/logo-image.svg"
-              alt="Logo image"
+              src="/images/logo.png"
+              alt="Prime Labs logo" style={{ height: 48, width: "auto" }}
             />
           </Link>
           <div className="flex items-center gap-4 lg:hidden">

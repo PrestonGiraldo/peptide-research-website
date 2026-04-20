@@ -12,9 +12,7 @@ export function Footer8() {
           {/* Brand */}
           <div>
             <Link to="/" className="block mb-6">
-              <div style={{ fontFamily: "Poppins, Arial, sans-serif", fontWeight: 800, fontSize: "1.4rem", letterSpacing: "-0.02em", color: "#faf9f5" }}>
-                Your<span style={{ color: "#d97757" }}>Co.</span>
-              </div>
+              <img src="/images/logo.png" alt="Prime Labs" style={{ height: 56, width: "auto", filter: "brightness(0) invert(1)" }} />
             </Link>
             <p style={{ fontFamily: "Lora, Georgia, serif", color: "rgba(250,249,245,0.5)", fontSize: "0.9rem", lineHeight: 1.75, maxWidth: 240 }}>
               Research-grade peptides with independently verified purity. For laboratory and research use only.
