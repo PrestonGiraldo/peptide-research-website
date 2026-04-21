@@ -28,7 +28,7 @@ export function Navbar2() {
   return (
     <section
       id="relume"
-      className="flex w-full items-center border-b border-border-primary bg-background-primary lg:min-h-18 lg:px-[5%]"
+      className="flex w-full items-center lg:min-h-18 lg:px-[5%]" style={{ background: "#141413", borderBottom: "1px solid rgba(200,168,75,0.2)" }}
     >
       <div className="mx-auto size-full lg:grid lg:grid-cols-[0.375fr_1fr_0.375fr] lg:items-center lg:justify-between lg:gap-4">
         <div className="flex min-h-16 items-center justify-between px-[5%] md:min-h-18 lg:min-h-full lg:px-0">
@@ -47,7 +47,7 @@ export function Navbar2() {
               onClick={useActive.toggleMobileMenu}
             >
               <motion.span
-                className="my-[3px] h-0.5 w-6 bg-black"
+                className="my-[3px] h-0.5 w-6" style={{ background: "#C8A84B" }}
                 animate={useActive.animateMobileMenuButtonSpan}
                 variants={{
                   open: { translateY: 8, transition: { delay: 0.1 } },
@@ -56,7 +56,7 @@ export function Navbar2() {
                 }}
               />
               <motion.span
-                className="my-[3px] h-0.5 w-6 bg-black"
+                className="my-[3px] h-0.5 w-6" style={{ background: "#C8A84B" }}
                 animate={useActive.animateMobileMenu}
                 variants={{
                   open: { width: 0, transition: { duration: 0.1 } },
@@ -64,7 +64,7 @@ export function Navbar2() {
                 }}
               />
               <motion.span
-                className="my-[3px] h-0.5 w-6 bg-black"
+                className="my-[3px] h-0.5 w-6" style={{ background: "#C8A84B" }}
                 animate={useActive.animateMobileMenuButtonSpan}
                 variants={{
                   open: { translateY: -8, transition: { delay: 0.1 } },
@@ -84,15 +84,15 @@ export function Navbar2() {
           initial="close"
           exit="close"
           transition={{ duration: 0.4 }}
-          className="overflow-hidden px-[5%] text-center lg:flex lg:items-center lg:justify-center lg:px-0 lg:[--height-closed:auto] lg:[--height-open:auto]"
+          className="overflow-hidden px-[5%] text-center lg:flex lg:items-center lg:justify-center lg:px-0 lg:[--height-closed:auto] lg:[--height-open:auto]" style={{ background: "#141413" }}
         >
-          <Link to="/shop" className="block py-3 text-md first:pt-7 lg:px-4 lg:py-2 lg:text-base first:lg:pt-2">
+          <Link to="/shop" className="block py-3 text-md first:pt-7 lg:px-4 lg:py-2 lg:text-base first:lg:pt-2" style={{ color: "rgba(250,249,245,0.8)", fontFamily: "Poppins, Arial, sans-serif", fontWeight: 500 }}>
             Shop
           </Link>
-          <Link to="/about-us" className="block py-3 text-md first:pt-7 lg:px-4 lg:py-2 lg:text-base first:lg:pt-2">
+          <Link to="/about-us" className="block py-3 text-md first:pt-7 lg:px-4 lg:py-2 lg:text-base first:lg:pt-2" style={{ color: "rgba(250,249,245,0.8)", fontFamily: "Poppins, Arial, sans-serif", fontWeight: 500 }}>
             About
           </Link>
-          <Link to="/purity-and-compliance" className="block py-3 text-md first:pt-7 lg:px-4 lg:py-2 lg:text-base first:lg:pt-2">
+          <Link to="/purity-and-compliance" className="block py-3 text-md first:pt-7 lg:px-4 lg:py-2 lg:text-base first:lg:pt-2" style={{ color: "rgba(250,249,245,0.8)", fontFamily: "Poppins, Arial, sans-serif", fontWeight: 500 }}>
             Purity
           </Link>
           <div
@@ -100,7 +100,7 @@ export function Navbar2() {
             onMouseLeave={useActive.closeOnDesktopDropdownMenu}
           >
             <button
-              className="flex w-full items-center justify-center gap-4 py-3 text-center text-md lg:w-auto lg:flex-none lg:justify-start lg:gap-2 lg:px-4 lg:py-2 lg:text-base"
+              className="flex w-full items-center justify-center gap-4 py-3 text-center text-md lg:w-auto lg:flex-none lg:justify-start lg:gap-2 lg:px-4 lg:py-2 lg:text-base" style={{ color: "rgba(250,249,245,0.8)", fontFamily: "Poppins, Arial, sans-serif", fontWeight: 500 }}
               onClick={useActive.openOnMobileDropdownMenu}
             >
               <span>Resources</span>
@@ -122,15 +122,15 @@ export function Navbar2() {
                 initial="close"
                 exit="close"
                 transition={{ duration: 0.2 }}
-                className="bg-background-primary lg:absolute lg:z-50 lg:border lg:border-border-primary lg:p-2 lg:[--y-close:25%]"
+                className="lg:absolute lg:z-50 lg:border lg:p-2 lg:[--y-close:25%]" style={{ background: "#141413", borderColor: "rgba(200,168,75,0.2)" }}
               >
-                <Link to="/purity-and-compliance" className="block py-3 text-center lg:px-4 lg:py-2 lg:text-left">
+                <Link to="/purity-and-compliance" className="block py-3 text-center lg:px-4 lg:py-2 lg:text-left" style={{ color: "rgba(250,249,245,0.8)", fontFamily: "Poppins, Arial, sans-serif" }}>
                   Compliance
                 </Link>
-                <Link to="/contact" className="block py-3 text-center lg:px-4 lg:py-2 lg:text-left">
+                <Link to="/contact" className="block py-3 text-center lg:px-4 lg:py-2 lg:text-left" style={{ color: "rgba(250,249,245,0.8)", fontFamily: "Poppins, Arial, sans-serif" }}>
                   FAQ
                 </Link>
-                <Link to="/contact" className="block py-3 text-center lg:px-4 lg:py-2 lg:text-left">
+                <Link to="/contact" className="block py-3 text-center lg:px-4 lg:py-2 lg:text-left" style={{ color: "rgba(250,249,245,0.8)", fontFamily: "Poppins, Arial, sans-serif" }}>
                   Contact
                 </Link>
               </motion.nav>

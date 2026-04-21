@@ -6,10 +6,10 @@ import { Link } from "react-router-dom";
 const products = [
   { name: "BPC-157",       dose: "10mg", price: "$45", tag: "Bestseller", img: "/images/product-bpc157.jpg" },
   { name: "TB-500",        dose: "5mg",  price: "$52", tag: "Popular",    img: "/images/product-tb500.jpg" },
-  { name: "Melanotan II",  dose: "10mg", price: "$38", tag: null,         img: "/images/product-ipamorelin.jpg" },
-  { name: "Ipamorelin",    dose: "5mg",  price: "$48", tag: "New",        img: "/images/product-bpc157.jpg" },
-  { name: "CJC-1295",      dose: "2mg",  price: "$55", tag: null,         img: "/images/product-tb500.jpg" },
-  { name: "Sermorelin",    dose: "15mg", price: "$42", tag: null,         img: "/images/product-ipamorelin.jpg" },
+  { name: "Melanotan II",  dose: "10mg", price: "$38", tag: null,         img: "/images/product-tb500.jpg" },
+  { name: "Ipamorelin",    dose: "5mg",  price: "$48", tag: "New",        img: "/images/product-ipamorelin.jpg" },
+  { name: "CJC-1295",      dose: "2mg",  price: "$55", tag: null,         img: "/images/product-bpc157.jpg" },
+  { name: "Sermorelin",    dose: "15mg", price: "$42", tag: null,         img: "/images/product-tb500.jpg" },
 ];
 
 const useCarousel = () => {
