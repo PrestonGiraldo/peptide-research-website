@@ -24,9 +24,7 @@ export function Layout522() {
             <div className="absolute inset-0 z-0">
               <div className="absolute inset-0 bg-black/50" />
               <img
-                src="/images/product-ipamorelin.jpg"
-                className="size-full object-cover"
-                alt="Relume placeholder image"
+                src="/images/about-compliance.jpg" className="size-full object-cover" alt="Prime Labs value"
               />
             </div>
             <div className="relative z-10">
@@ -54,9 +52,7 @@ export function Layout522() {
             <div className="absolute inset-0 z-0">
               <div className="absolute inset-0 bg-black/50" />
               <img
-                src="/images/product-ipamorelin.jpg"
-                className="size-full object-cover"
-                alt="Relume placeholder image"
+                src="/images/about-us-operations.jpg" className="size-full object-cover" alt="Prime Labs value"
               />
             </div>
             <div className="relative z-10 flex flex-1 flex-col justify-between">
@@ -86,9 +82,7 @@ export function Layout522() {
             <div className="absolute inset-0 z-0">
               <div className="absolute inset-0 bg-black/50" />
               <img
-                src="/images/product-ipamorelin.jpg"
-                className="size-full object-cover"
-                alt="Relume placeholder image"
+                src="/images/about-support.jpg" className="size-full object-cover" alt="Prime Labs value"
               />
             </div>
             <div className="relative z-10 flex flex-1 flex-col justify-between">

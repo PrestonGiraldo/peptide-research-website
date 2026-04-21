@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 export function Header62({ eyebrow = "Established", heading = "Research peptides, verified", body = "US-based supplier of high-purity research peptides for independent scientists and biotech teams." }) {
   return (
     <section className="relative overflow-hidden px-[5%] py-24 md:py-32">
-      <img src="/images/about-bg.jpg" alt="" aria-hidden="true"
+      <img src="/images/contact-header-bg.jpg" alt="" aria-hidden="true"
         className="absolute inset-0 w-full h-full object-cover" />
       <div className="absolute inset-0" style={{ background: "rgba(20,20,19,0.78)" }} />
       <div className="absolute inset-0 pointer-events-none" style={{ background: "radial-gradient(ellipse at 50% 0%, rgba(200,168,75,0.08) 0%, transparent 55%)" }} />

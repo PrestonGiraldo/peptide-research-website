@@ -47,7 +47,7 @@ export function Layout423() {
             <div className="absolute inset-0 flex size-full flex-col items-center justify-center self-start">
               <div className="absolute inset-0 bg-black/50" />
               <img
-                src="/images/product-ipamorelin.jpg"
+                src="/images/testing-hplc.jpg"
                 alt="Relume placeholder image 1"
                 className="size-full object-cover"
               />
@@ -117,7 +117,7 @@ export function Layout423() {
             <div className="absolute inset-0 flex size-full flex-col items-center justify-center self-start">
               <div className="absolute inset-0 bg-black/50" />
               <img
-                src="/images/product-ipamorelin.jpg"
+                src="/images/testing-coa.jpg"
                 alt="Relume placeholder image 2"
                 className="size-full object-cover"
               />
@@ -187,7 +187,7 @@ export function Layout423() {
             <div className="absolute inset-0 flex size-full flex-col items-center justify-center self-start">
               <div className="absolute inset-0 bg-black/50" />
               <img
-                src="/images/product-ipamorelin.jpg"
+                src="/images/testing-sterility.jpg"
                 alt="Relume placeholder image 3"
                 className="size-full object-cover"
               />

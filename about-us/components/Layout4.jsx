@@ -56,7 +56,7 @@ export function Layout4() {
           </div>
           <div>
             <img
-              src="/images/product-tb500.jpg"
+              src="/images/lab-analysis.jpg"
               className="w-full object-cover"
               alt="Relume placeholder image"
             />

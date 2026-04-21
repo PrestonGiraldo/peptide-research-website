@@ -24,9 +24,7 @@ export function Blog38() {
           <div className="flex size-full flex-col items-start justify-start text-start">
             <a href="#" className="mb-6 w-full">
               <img
-                src="/images/cta-bg.jpg"
-                alt="Relume placeholder image"
-                className="aspect-[3/2] size-full object-cover"
+                src="/images/article-assay.jpg" alt="Research article" className="aspect-[3/2] size-full object-cover"
               />
             </a>
             <div className="rb-4 mb-4 flex w-full items-center justify-start">
@@ -57,9 +55,7 @@ export function Blog38() {
           <div className="flex size-full flex-col items-start justify-start text-start">
             <a href="#" className="mb-6 w-full">
               <img
-                src="/images/cta-bg.jpg"
-                alt="Relume placeholder image"
-                className="aspect-[3/2] size-full object-cover"
+                src="/images/article-purity.jpg" alt="Research article" className="aspect-[3/2] size-full object-cover"
               />
             </a>
             <div className="rb-4 mb-4 flex w-full items-center justify-start">
@@ -90,9 +86,7 @@ export function Blog38() {
           <div className="flex size-full flex-col items-start justify-start text-start">
             <a href="#" className="mb-6 w-full">
               <img
-                src="/images/cta-bg.jpg"
-                alt="Relume placeholder image"
-                className="aspect-[3/2] size-full object-cover"
+                src="/images/article-storage.jpg" alt="Research article" className="aspect-[3/2] size-full object-cover"
               />
             </a>
             <div className="rb-4 mb-4 flex w-full items-center justify-start">

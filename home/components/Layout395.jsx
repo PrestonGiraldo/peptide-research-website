@@ -21,8 +21,7 @@ export function Layout395() {
           <div className="flex flex-col border border-border-primary">
             <div className="flex w-full flex-col items-center justify-center self-start">
               <img
-                src="/images/product-bpc157.jpg"
-                alt="Relume placeholder image 1"
+                src="/images/trust-credentials.jpg" alt="Trust factor"
               />
             </div>
             <div className="flex flex-1 flex-col justify-center p-6 md:p-8">
@@ -50,8 +49,7 @@ export function Layout395() {
           <div className="flex flex-col border border-border-primary">
             <div className="flex w-full flex-col items-center justify-center self-start">
               <img
-                src="/images/product-bpc157.jpg"
-                alt="Relume placeholder image 1"
+                src="/images/trust-shipping.jpg" alt="Trust factor"
               />
             </div>
             <div className="flex flex-1 flex-col justify-center p-6 md:p-8">
@@ -77,8 +75,7 @@ export function Layout395() {
           <div className="flex flex-col border border-border-primary">
             <div className="flex w-full flex-col items-center justify-center self-start">
               <img
-                src="/images/product-bpc157.jpg"
-                alt="Relume placeholder image 1"
+                src="/images/trust-testing.jpg" alt="Trust factor"
               />
             </div>
             <div className="flex flex-1 flex-col justify-center p-6 md:p-8">
